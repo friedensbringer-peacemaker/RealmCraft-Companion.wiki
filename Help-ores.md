@@ -45,7 +45,7 @@ Explore starts with the bounded region. Random spatial sample expands the additi
 [Ore layers in 3D](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-ore3D) · [Analysis presets](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-orePresets) · [Create maps](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-maps) · [Statistics · Beta](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-statistics)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

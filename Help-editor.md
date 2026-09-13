@@ -20,7 +20,7 @@ Appearance in RealmCraft, successful loading and continued saving are not guaran
 [Backup from device](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-backup) · [Restore Mac → Quest](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-restore) · [Player & inventory](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-player)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

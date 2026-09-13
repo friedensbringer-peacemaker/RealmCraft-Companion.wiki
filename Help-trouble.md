@@ -46,7 +46,7 @@ A contiguous scan with spatial data is required. Older reports, samples or very 
 [Step-by-step setup](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-setup) · [Background maps](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-backgroundMaps) · [Material plan · targets & ingredients](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-materialPlan) · [Report data & bugs](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-feedback)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

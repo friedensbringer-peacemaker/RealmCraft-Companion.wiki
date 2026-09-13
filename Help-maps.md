@@ -40,7 +40,7 @@ Clear map cache… in the actions menu clears the reusable computation cache aft
 [Background maps](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-backgroundMaps) · [Route planning & navigation · Beta](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-navigation) · [Ore frequency and mining trials](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-ores) · [Portal pairs · observation & planning](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-portals) · [Step-by-step setup](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-setup)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

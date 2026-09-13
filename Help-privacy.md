@@ -25,7 +25,7 @@ Videos & tips can fetch YouTube thumbnails while browsing. Recipe data and mater
 [AI export](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-aiExport) · [ZIP & sharing](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-zip) · [Report data & bugs](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-feedback)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

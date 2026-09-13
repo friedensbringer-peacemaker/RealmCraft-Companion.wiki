@@ -25,7 +25,7 @@ Keep this bilingual skill in bundled `Resources/AgentSkills/realmcraft-public-do
 Check generated links, deterministic generation, source checksums, catalog freshness, privacy rules, image allowlists and embedded archives before committing. Verify the remote wiki and main repository separately after publishing. A successful source push does not prove the wiki, screenshots or downloadable app were updated. Report the actual published and built versions and any remaining gap. Keep the credit **100% vibe-coded with OpenAI Codex** and **Codex Astra** visible.
 
 ---
-Source version: **1.7.54 (76)** · [Resources/AgentSkills/realmcraft-public-docs/SKILL-en.md](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/AgentSkills/realmcraft-public-docs/SKILL-en.md)
+Source version: **1.7.59 (81)** · [Resources/AgentSkills/realmcraft-public-docs/SKILL-en.md](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/AgentSkills/realmcraft-public-docs/SKILL-en.md)
 
 Generated from app help. Please make changes in the linked sources.
 

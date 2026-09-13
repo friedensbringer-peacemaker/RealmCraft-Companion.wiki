@@ -31,7 +31,7 @@ Opening a connection from an edited line also checks the unsaved draft. Cancel o
 [Metro journeys · resume & export](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-metroJourneys) · [Portal pairs · observation & planning](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-portals) · [Create maps](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-maps) · [Network assistant · auto-plan](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-metroPlanner)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

@@ -24,7 +24,7 @@ Copy coordinates helps locate a chest in Maps. The actions menu exports the scan
 [Player & inventory](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-player) · [Statistics · Beta](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-statistics) · [Conversation · Beta](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-conversation) · [Appearance, icons & spoilers](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-appearance)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

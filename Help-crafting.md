@@ -41,12 +41,26 @@ Use the separate “Include in the combined AI export” checkbox to select indi
 
 In AI export, “Include selected crafting and obtaining guides” adds the selection to world context. Markdown and JSON contain the same guides; generate context again after changing the selection. The recipe browser filter “Only personally verified guides” shows items with at least one current personal confirmation. Other variants of the same item may still be unverified.
 
+## ILLUSTRATED STEPS
+Every existing recipe variant and obtaining guide offers an illustrated walkthrough. Choose a step number or use Previous step / Next step. Recipe sketches show ingredients, station, arrangement and result. Quantities follow Desired quantity. Arrangements and grids always represent one batch. Linked ingredients and stations open their catalog entries. Explanatory sketches remain visible without an artwork pack; installed item icons are used when enabled. The pictures are not game screenshots and do not confirm RealmCraft mechanics.
+
+## QUESTIONS AND SINGLE STEPS
+In Conversation, ask “How do I make a pickaxe and what do I need?”. For multiple materials the Companion asks you to choose; “diamond” then selects the matching pickaxe. “How do I make 2 diamond pickaxes step by step?” starts at step 1. “next”, “previous step” and “Step 3” navigate the same guide, retaining the chosen quantity. Questions about owned supplies remain separate from recipe requirements.
+
+## SCOPE FOR THE AGENT
+For agents and AI export offer three scopes: My selection, All personally verified guides and All documented guides. Full scope is selected by default and includes labeled unverified references. “Include ingredient and station recipes” adds linked prerequisites in My selection; single exports also include them. Personally verified scope stays limited to current confirmations.
+
+“Save guides as Markdown…” or “Copy Markdown” exports the chosen scope completely. Markdown includes numbered steps and readable grids; JSON additionally includes ingredient alternatives, requirements, yields and step objects. Sketches are not exported as image attachments. An agent can use the data for material questions and give one step at a time on request. Prerequisite references use one batch each and are not a precomputed shopping list; alternatives, stock, station construction and shared intermediates must be resolved first.
+
+## MISSING PACK ICONS
+Enable Icons + text under Item icons. Existing pack images remain usable after catalog extensions. If additional files are missing, the pack settings offer Load missing icons. Illustrated recipe steps use available pack icons and explanatory sketches for missing images.
+
 ## Related topics
 
 [Material plan · targets & ingredients](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-materialPlan) · [Conversation · Beta](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-conversation) · [Appearance, icons & spoilers](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-appearance)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

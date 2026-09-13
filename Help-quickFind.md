@@ -16,7 +16,7 @@ Search uses bundled local catalogs, not your world, chests or personal AI data. 
 [Navigation & controls](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-companion) · [Crafting / Recipes](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-crafting) · [Build guides & block plans](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-builds) · [Videos & tips](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-videos)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

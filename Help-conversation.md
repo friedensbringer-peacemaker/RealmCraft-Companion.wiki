@@ -32,7 +32,7 @@ The backup picker matches the other world tools. Without a backup, ask knowledge
 [Crafting / Recipes](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-crafting) · [Material plan · targets & ingredients](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-materialPlan) · [Chests & item search](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-chests) · [Build coach · step by step](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-buildCoach)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

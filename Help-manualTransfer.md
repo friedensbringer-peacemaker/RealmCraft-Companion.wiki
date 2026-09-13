@@ -63,7 +63,7 @@ Meta USB/device guidance: https://developers.meta.com/horizon/documentation/nati
 [Step-by-step setup](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-setup) · [ZIP & sharing](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-zip) · [Restore Mac → Quest](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-restore)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/TRANSFER-en.md](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/TRANSFER-en.md)
+Source version: **1.7.59 (81)** · [Resources/TRANSFER-en.md](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/TRANSFER-en.md)
 
 Generated from app help. Please make changes in the linked sources.
 

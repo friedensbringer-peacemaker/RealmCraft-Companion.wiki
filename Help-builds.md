@@ -35,7 +35,7 @@ Open Add materials to plan … and review every row. Only unambiguous item IDs a
 [Build coach · step by step](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-buildCoach) · [Crafting / Recipes](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-crafting) · [Appearance, icons & spoilers](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-appearance)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

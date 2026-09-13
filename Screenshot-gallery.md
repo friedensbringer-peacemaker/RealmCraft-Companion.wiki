@@ -29,7 +29,7 @@ A 128 × 128 block area of the approved demo. Overview, Walk and Fly inspect sim
 
 
 ---
-Source version: **1.7.54 (76)** · [Resources/PublicDocumentation.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/PublicDocumentation.json)
+Source version: **1.7.59 (81)** · [Resources/PublicDocumentation.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/PublicDocumentation.json)
 
 Generated from app help. Please make changes in the linked sources.
 

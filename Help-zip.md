@@ -25,7 +25,7 @@ Share the app rather than your personal saves. ADB and map tools can be installe
 [Worlds & backups · storage](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-library) · [Privacy & links](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-privacy)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

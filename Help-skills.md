@@ -24,7 +24,7 @@ The bundled RealmCraft public documentation skill describes how an agent refresh
 [AI export](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-aiExport) · [Help from an agent](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-agent)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

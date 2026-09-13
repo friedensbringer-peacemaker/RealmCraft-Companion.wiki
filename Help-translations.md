@@ -15,7 +15,7 @@ A central translation editor and native language-pack import/export/share button
 [Development & source](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-development) · [Appearance, icons & spoilers](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-appearance) · [Assistant instructions · Skills](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-skills)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

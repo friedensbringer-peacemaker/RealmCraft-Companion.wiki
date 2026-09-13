@@ -104,7 +104,7 @@ Choose Later in the assistant. On Home, Use offline opens recipes; Quick find at
 [Backup from device](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-backup) · [Transfer without ADB](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-manualTransfer) · [Troubleshooting](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-trouble) · [Help from an agent](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-agent)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/SETUP-en.md](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/SETUP-en.md)
+Source version: **1.7.59 (81)** · [Resources/SETUP-en.md](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/SETUP-en.md)
 
 Generated from app help. Please make changes in the linked sources.
 

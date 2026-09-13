@@ -20,7 +20,7 @@ Layer Y is directly editable. Lower, Higher, the slider and ↑/↓ while focuse
 [Ore frequency and mining trials](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-ores) · [Analysis presets](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-orePresets) · [Appearance, icons & spoilers](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-appearance)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

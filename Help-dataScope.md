@@ -30,7 +30,7 @@ Metro, portal and ore-trial drafts and open material plans share central Save / 
 [Worlds & backups · storage](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-library) · [Metro journeys · resume & export](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-metroJourneys) · [Material plan · targets & ingredients](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-materialPlan) · [Privacy & links](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-privacy)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

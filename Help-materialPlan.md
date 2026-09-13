@@ -26,7 +26,7 @@ Build guides use one dialog with two steps: 1 of 2 reviews rows; 2 of 2 shows th
 [Crafting / Recipes](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-crafting) · [Conversation · Beta](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-conversation) · [Data timing & saving](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-dataScope)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

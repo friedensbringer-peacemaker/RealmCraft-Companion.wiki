@@ -23,7 +23,7 @@ Enable Signs in the map layers to show readable labels immediately. Search, dime
 [Create maps](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-maps) · [Chests & item search](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-chests) · [Conversation · Beta](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-conversation)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

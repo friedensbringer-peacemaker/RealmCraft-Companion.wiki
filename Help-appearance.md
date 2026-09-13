@@ -27,7 +27,7 @@ At narrow widths, page actions move below the title; scroll the action row horiz
 [Crafting / Recipes](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-crafting) · [Material plan · targets & ingredients](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-materialPlan) · [Build guides & block plans](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-builds) · [Privacy & links](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-privacy) · [Languages & translation contributions](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-translations)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 

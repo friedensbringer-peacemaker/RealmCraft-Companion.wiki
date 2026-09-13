@@ -30,7 +30,7 @@ Do not edit world files directly inside the library: identical files may be shar
 [Backup from device](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-backup) · [Restore Mac → Quest](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-restore) · [ZIP & sharing](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-zip) · [Data timing & saving](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/wiki/Help-dataScope)
 
 ---
-Source version: **1.7.54 (76)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
+Source version: **1.7.59 (81)** · [Resources/HelpArticles.json](https://github.com/friedensbringer-peacemaker/RealmCraft-Companion/blob/main/RealmCraftCompanion/Resources/HelpArticles.json)
 
 Generated from app help. Please make changes in the linked sources.
 
